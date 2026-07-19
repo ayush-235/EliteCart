@@ -1,0 +1,570 @@
+{
+  "users": [
+    {
+      "id": "seller-001",
+      "name": "TechVault Store",
+      "email": "seller1@elitecart.com",
+      "password": "$2a$10$92omVveSH8lY59RYVjD4.OQJIOpoLw1pUnFZwaACi4a/IHl03h5/u",
+      "role": "seller",
+      "addresses": []
+    },
+    {
+      "id": "seller-002",
+      "name": "StyleHub Store",
+      "email": "seller2@elitecart.com",
+      "password": "$2a$10$92omVveSH8lY59RYVjD4.OQJIOpoLw1pUnFZwaACi4a/IHl03h5/u",
+      "role": "seller",
+      "addresses": []
+    },
+    {
+      "id": "customer-001",
+      "name": "Ayush Verma",
+      "email": "customer@elitecart.com",
+      "password": "$2a$10$92omVveSH8lY59RYVjD4.OQJIOpoLw1pUnFZwaACi4a/IHl03h5/u",
+      "role": "customer",
+      "addresses": [
+        {
+          "id": "addr-001",
+          "label": "Home",
+          "fullName": "Ayush Verma",
+          "phone": "+91 9876543210",
+          "street": "Flat No. 402, Royal Residency, Sector 62",
+          "city": "Noida",
+          "state": "Uttar Pradesh",
+          "zip": "201301"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "boAt Rockerz 450 Bluetooth On-Ear Headphones",
+      "description": "Immerse yourself in HD audio with the boAt Rockerz 450. Features 40mm dynamic drivers, padded earcups, and up to 15 hours of playback. Lightweight foldable design for all-day comfort.",
+      "features": ["40mm Premium Dynamic Drivers", "Up to 15 Hours Playback", "Bluetooth + AUX Dual Connectivity", "Integrated Controls with Microphone", "Lightweight Foldable Design"],
+      "price": 1499,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 120,
+      "rating": 4.5,
+      "reviewsCount": 350,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-002",
+      "name": "Apple iPad 10th Gen 10.9\" (64GB, Wi-Fi, Silver)",
+      "description": "The colorful, all-screen iPad is designed for all the things you love to do. Powered by the A14 Bionic chip for fast performance, with a stunning 10.9-inch Liquid Retina display, 12MP front and back cameras, and all-day battery life.",
+      "features": ["A14 Bionic chip with Neural Engine", "10.9\" Liquid Retina Display (2360×1640)", "12MP Wide Back Camera + 12MP Ultra Wide Front Camera", "USB-C Connector for charging and accessories", "Support for Apple Pencil (1st gen) & Magic Keyboard Folio"],
+      "price": 33900,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 20,
+      "rating": 4.7,
+      "reviewsCount": 128,
+      "images": [
+        "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1561154464-82e9aab73d56?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-003",
+      "name": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+      "description": "Industry-leading noise cancellation with 8 microphones and Auto NC Optimizer. Exceptional sound quality with 30mm carbon fiber composite drivers. Ultra-comfortable lightweight design at only 250g.",
+      "features": ["Industry-leading Noise Cancellation with 8 microphones", "30mm Carbon Fiber Composite Drivers", "30 Hours Battery Life with Quick Charge (3 min = 3 hrs)", "Multipoint Bluetooth for 2 devices simultaneously", "Speak-to-Chat auto-pause and Adaptive Sound Control"],
+      "price": 26990,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 22,
+      "rating": 4.8,
+      "reviewsCount": 96,
+      "images": [
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-004",
+      "name": "OnePlus Nord Buds 2r True Wireless Earbuds",
+      "description": "Deep, rich bass with 12.4mm titanium drivers, dual mics for crystal clear calls, and a massive 38 hours of combined playback. IP55 rated for sweat and water resistance.",
+      "features": ["12.4mm Dynamic Titanium Drivers", "Dual Mics with AI Noise Reduction", "IP55 Sweat & Water Resistance", "Up to 38 Hours Total Battery Life", "10 min charge = 5 hours playback"],
+      "price": 2199,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 250,
+      "rating": 4.4,
+      "reviewsCount": 612,
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-005",
+      "name": "Logitech MX Master 3S Wireless Performance Mouse",
+      "description": "An icon remastered. Feel every moment of your workflow with precision, tactility, and performance. Features Quiet Click buttons, 8K DPI tracking on glass, and the legendary MagSpeed scroll wheel.",
+      "features": ["8000 DPI Tracking on Any Surface (including glass)", "MagSpeed Scroll Wheel (1000 lines/sec)", "Quiet Click Buttons (90% noise reduction)", "Ergonomic Design with Thumb Scroll Wheel", "USB-C Rechargeable: 70 Days Battery Life"],
+      "price": 9499,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 40,
+      "rating": 4.8,
+      "reviewsCount": 154,
+      "images": [
+        "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-006",
+      "name": "JBL Charge 5 Portable Bluetooth Speaker",
+      "description": "Bold JBL Original Pro Sound with optimized long excursion driver and dual JBL bass radiators. IP67 waterproof and dustproof with 20 hours of playtime. Built-in powerbank to charge your devices.",
+      "features": ["JBL Original Pro Sound with dual bass radiators", "IP67 Waterproof and Dustproof Certified", "20 Hours of Non-stop Playtime", "Built-in Powerbank to charge your phone", "PartyBoost: Pair multiple JBL speakers together"],
+      "price": 13999,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 30,
+      "rating": 4.7,
+      "reviewsCount": 215,
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-007",
+      "name": "Samsung Galaxy Watch 6 Classic (43mm, Bluetooth)",
+      "description": "The iconic rotating bezel is back with premium style. Featuring a 1.3-inch Super AMOLED display, advanced health monitoring including BIA body composition analysis, sleep coaching, and Wear OS powered by Samsung.",
+      "features": ["Classic Rotating Bezel for intuitive navigation", "1.3\" Super AMOLED Display (432×432)", "BIA Body Composition Analysis Sensor", "Advanced Sleep Coaching with Sleep Tracking", "5ATM + IP68 Water Resistance & MIL-STD-810H"],
+      "price": 23999,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 15,
+      "rating": 4.6,
+      "reviewsCount": 72,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-008",
+      "name": "Kindle Paperwhite (16 GB) 6.8\" Display with Warm Light",
+      "description": "The thinnest and lightest Kindle Paperwhite yet. A flush-front 6.8-inch 300 ppi glare-free display with adjustable warm light lets you read comfortably for hours, indoors and outdoors, day and night.",
+      "features": ["6.8\" glare-free 300 ppi Paperwhite Display", "Adjustable warm light for comfortable night reading", "Up to 10 weeks of battery life on single charge", "IPX8 Waterproof (submersible in 2m for 60 min)", "16 GB storage holds thousands of books"],
+      "price": 14999,
+      "category": "Electronics",
+      "sellerId": "seller-001",
+      "stock": 45,
+      "rating": 4.7,
+      "reviewsCount": 340,
+      "images": [
+        "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-009",
+      "name": "Atomic Habits by James Clear (Paperback)",
+      "description": "The #1 New York Times bestseller. An easy and proven way to build good habits and break bad ones. James Clear reveals practical strategies that teach you how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.",
+      "features": ["Author: James Clear", "320 Pages, Paperback Edition", "#1 New York Times & International Bestseller", "Practical strategies backed by scientific research", "Sold over 15 million copies worldwide"],
+      "price": 350,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 300,
+      "rating": 4.8,
+      "reviewsCount": 1420,
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-010",
+      "name": "The Psychology of Money by Morgan Housel",
+      "description": "Timeless lessons on wealth, greed, and happiness. Morgan Housel shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life's most important topics.",
+      "features": ["Author: Morgan Housel", "256 Pages, Paperback Edition", "19 short stories about the emotional side of money", "Wall Street Journal & International Bestseller", "Must-read for investors, entrepreneurs, and anyone curious about money"],
+      "price": 299,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 280,
+      "rating": 4.7,
+      "reviewsCount": 980,
+      "images": [
+        "https://images.unsplash.com/photo-1592496431122-2349e0fbc666?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-011",
+      "name": "Ikigai: The Japanese Secret to a Long and Happy Life",
+      "description": "Discover the Japanese philosophy of Ikigai — the intersection of what you love, what you're good at, what the world needs, and what you can be paid for. International bestseller hardcover edition.",
+      "features": ["Authors: Hector Garcia & Francesc Miralles", "208 Pages, Hardcover Edition", "Features interviews with Okinawa's centenarians", "International Bestseller translated into 60+ languages", "Beautifully designed with elegant jacket cover"],
+      "price": 350,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 210,
+      "rating": 4.8,
+      "reviewsCount": 940,
+      "images": [
+        "https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-012",
+      "name": "Rich Dad Poor Dad by Robert T. Kiyosaki (Paperback)",
+      "description": "The #1 personal finance book of all time. Robert Kiyosaki challenges the way we think about money by telling the story of his two dads — his real father and the father of his best friend — and how they shaped his views on investing.",
+      "features": ["Author: Robert T. Kiyosaki", "336 Pages, Mass Market Paperback", "#1 Personal Finance Book for over 25 years", "Challenges conventional thinking about money & investing", "Sold over 40 million copies in 109 countries"],
+      "price": 299,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 260,
+      "rating": 4.6,
+      "reviewsCount": 1150,
+      "images": [
+        "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-013",
+      "name": "The Subtle Art of Not Giving a F*ck by Mark Manson",
+      "description": "A counterintuitive approach to living a good life. Mark Manson argues that improving our lives hinges not on our ability to turn lemons into lemonade, but on learning to stomach lemons better.",
+      "features": ["Author: Mark Manson", "224 Pages, Paperback Edition", "Multi-million copy International Bestseller", "Brutally honest and refreshingly real self-help", "Translated into over 30 languages worldwide"],
+      "price": 250,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 190,
+      "rating": 4.5,
+      "reviewsCount": 870,
+      "images": [
+        "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-014",
+      "name": "Deep Work by Cal Newport (Paperback)",
+      "description": "Rules for Focused Success in a Distracted World. Cal Newport makes the case that deep work — the ability to focus without distraction on a cognitively demanding task — is becoming increasingly rare and increasingly valuable.",
+      "features": ["Author: Cal Newport", "296 Pages, Paperback Edition", "Wall Street Journal Business Bestseller", "Practical rules for achieving focused productivity", "Essential reading for knowledge workers and students"],
+      "price": 320,
+      "category": "Books",
+      "sellerId": "seller-002",
+      "stock": 140,
+      "rating": 4.6,
+      "reviewsCount": 560,
+      "images": [
+        "https://images.unsplash.com/photo-1513001900722-370f803f498d?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-015",
+      "name": "The Derma Co 10% Vitamin C Face Serum for Glowing Skin",
+      "description": "Dermatologist-formulated serum with 10% Vitamin C, 5% Niacinamide, and Hyaluronic Acid. Brightens dark spots, reduces hyperpigmentation, and evens out skin tone for a natural glow.",
+      "features": ["10% Active Vitamin C (3-O-Ethyl Ascorbic Acid)", "5% Niacinamide for barrier repair and spot clearing", "Hyaluronic Acid for intense hydration", "Paraben-free, Sulfate-free, Fragrance-free", "Suitable for all skin types"],
+      "price": 649,
+      "category": "Beauty",
+      "sellerId": "seller-002",
+      "stock": 180,
+      "rating": 4.5,
+      "reviewsCount": 542,
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-016",
+      "name": "Lakme Absolute Perfect Radiance Skin Brightening Kit",
+      "description": "A complete 5-step skincare ritual by Lakme featuring face wash, toner, serum, day cream with SPF 30, and night cream. Infused with micro-crystals and Vitamin E for visibly brighter, radiant skin.",
+      "features": ["5-step Complete Skincare Ritual", "Micro-crystals technology for instant radiance", "Day Cream with SPF 30 PA++ Sun Protection", "Vitamin E and Glycerin for deep nourishment", "Dermatologically tested and suitable for all skin types"],
+      "price": 899,
+      "category": "Beauty",
+      "sellerId": "seller-002",
+      "stock": 100,
+      "rating": 4.3,
+      "reviewsCount": 320,
+      "images": [
+        "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-017",
+      "name": "Mamaearth Vitamin C Face Wash with Vitamin C & Turmeric",
+      "description": "Gentle daily face wash enriched with Vitamin C and Turmeric that removes dirt, oil, and impurities while brightening your skin. Made with natural ingredients, free from toxins and harmful chemicals.",
+      "features": ["Vitamin C for skin brightening and glow", "Turmeric for even skin tone and anti-blemish", "Gentle SLS-free and Paraben-free formula", "Made with natural and toxin-free ingredients", "Suitable for all skin types including sensitive skin"],
+      "price": 349,
+      "category": "Beauty",
+      "sellerId": "seller-002",
+      "stock": 200,
+      "rating": 4.4,
+      "reviewsCount": 680,
+      "images": [
+        "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-018",
+      "name": "Maybelline New York Fit Me Matte Foundation (310 Sun Beige)",
+      "description": "Poreless, smooth, natural coverage. Maybelline's Fit Me Matte + Poreless liquid foundation mattifies and refines pores for a naturally flawless look. Specially formulated for normal to oily skin.",
+      "features": ["Matte finish with pore-minimizing effect", "Lightweight, breathable formula that feels like skin", "Blendable medium-to-full buildable coverage", "Dermatologist tested, allergy tested, non-comedogenic", "Available in 20+ shades for Indian skin tones"],
+      "price": 499,
+      "category": "Beauty",
+      "sellerId": "seller-002",
+      "stock": 150,
+      "rating": 4.5,
+      "reviewsCount": 890,
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-019",
+      "name": "Bombay Shaving Company Premium Grooming Kit for Men",
+      "description": "Complete 6-piece luxury grooming set. Includes a precision safety razor, feather blades, shaving brush, pre-shave scrub, shaving cream with Tea Tree, and soothing post-shave balm. The perfect gift set.",
+      "features": ["Precision-engineered Double-edge Safety Razor", "Synthetic Fiber Brush for rich lather", "Pre-shave Scrub to prevent razor burns", "Shaving Cream with Tea Tree Oil & Aloe Vera", "Soothing Post-shave Cooling Balm (alcohol-free)"],
+      "price": 1850,
+      "category": "Beauty",
+      "sellerId": "seller-002",
+      "stock": 60,
+      "rating": 4.5,
+      "reviewsCount": 124,
+      "images": [
+        "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1626015713026-d837d172406f?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-020",
+      "name": "Philips Daily Collection 4.1L Air Fryer (HD9200/90)",
+      "description": "Enjoy crispy food with up to 90% less fat. Philips Rapid Air Technology circulates hot air for even frying without oil. 4.1L family-size capacity with adjustable temperature and time controls.",
+      "features": ["Patented Rapid Air Technology for even frying", "4.1 Liter Family-Size Capacity", "Adjustable temperature (80°C–200°C) and timer", "Dishwasher-safe non-stick removable basket", "No pre-heating needed, energy efficient"],
+      "price": 6499,
+      "category": "Home & Kitchen",
+      "sellerId": "seller-001",
+      "stock": 35,
+      "rating": 4.7,
+      "reviewsCount": 312,
+      "images": [
+        "https://images.unsplash.com/photo-1585515320310-259814833e62?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-021",
+      "name": "Adidas Men's Ultraboost Light Running Shoes",
+      "description": "The lightest Ultraboost ever. New-generation LEP and a 30% lighter Boost midsole deliver maximum energy return and cushioning. Primeknit+ upper made with recycled ocean-bound plastic.",
+      "features": ["30% Lighter BOOST Cushioning Midsole", "Linear Energy Push (LEP) for propulsion", "Primeknit+ breathable upper (recycled materials)", "Continental™ Rubber Outsole for extraordinary grip", "Ultra lightweight at just 290g"],
+      "price": 14999,
+      "category": "Fashion",
+      "sellerId": "seller-002",
+      "stock": 18,
+      "rating": 4.6,
+      "reviewsCount": 86,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-022",
+      "name": "Titan Neo Workwear Analog Silver Dial Watch",
+      "description": "Make a strong professional statement with the Titan Neo Workwear series. Classic round silver dial with date display, durable stainless steel case, and genuine black leather strap.",
+      "features": ["Quartz Movement with Date Display", "Mineral Glass Lens & Stainless Steel Case", "Genuine Black Leather Strap with buckle", "Water Resistant up to 50 Meters (5 ATM)", "Titan 2-Year Warranty"],
+      "price": 3495,
+      "category": "Fashion",
+      "sellerId": "seller-002",
+      "stock": 30,
+      "rating": 4.7,
+      "reviewsCount": 98,
+      "images": [
+        "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-023",
+      "name": "Hammonds Flycatcher Genuine Leather Messenger Bag",
+      "description": "Handcrafted premium oil-pulled leather messenger bag. Multiple organizer pockets and a padded compartment for 15.6\" laptops. Heavy-duty brass fittings with adjustable shoulder strap.",
+      "features": ["100% Genuine Premium Leather with inner lining", "Padded compartment for 15.6\" Laptop", "Heavy-duty brass metal fittings", "Adjustable shoulder strap", "Dimensions: 16 x 12 x 3.5 inches"],
+      "price": 2499,
+      "category": "Fashion",
+      "sellerId": "seller-002",
+      "stock": 42,
+      "rating": 4.6,
+      "reviewsCount": 115,
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-024",
+      "name": "InstaCuppa Classic French Press Coffee Maker (600ml)",
+      "description": "Brew perfect coffee in under 4 minutes. Premium French Press with 4-level stainless steel filtration, heat-resistant borosilicate glass carafe, and insulation sleeve.",
+      "features": ["Double mesh stainless steel filter system", "Heat-resistant borosilicate glass (600 ml)", "Measurement markings for precision brewing", "Includes protective sleeve and measuring scoop", "Dishwasher safe"],
+      "price": 1299,
+      "category": "Home & Kitchen",
+      "sellerId": "seller-001",
+      "stock": 65,
+      "rating": 4.6,
+      "reviewsCount": 230,
+      "images": [
+        "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&auto=format&fit=crop&q=80"
+      ]
+    },
+    {
+      "id": "prod-025",
+      "name": "Boldfit Premium 10mm Extra Thick Yoga Mat",
+      "description": "Extra-thick NBR foam yoga mat with superior cushioning and non-slip dual-sided grip. Eco-friendly, non-toxic, and sweat-resistant material with cotton carrying strap included.",
+      "features": ["10mm Extra-Thick NBR Foam", "Non-slip ribbed double-sided grip", "Eco-friendly, non-toxic material", "Cotton carrying strap included", "72 x 24 inches"],
+      "price": 799,
+      "category": "Sports",
+      "sellerId": "seller-001",
+      "stock": 80,
+      "rating": 4.6,
+      "reviewsCount": 380,
+      "images": [
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&auto=format&fit=crop&q=80"
+      ]
+    }
+  ],
+  "orders": [],
+  "reviews": [
+    {
+      "id": "rev-001",
+      "productId": "prod-001",
+      "customerId": "customer-001",
+      "customerName": "Ayush Verma",
+      "rating": 5,
+      "comment": "Amazing bass quality and extremely comfortable earmuffs. Battery easily lasts 2-3 days of normal use. Best headphone under ₹1,500!",
+      "createdAt": "2026-07-10T12:30:00Z"
+    },
+    {
+      "id": "rev-002",
+      "productId": "prod-002",
+      "customerId": "customer-001",
+      "customerName": "Sneha Iyer",
+      "rating": 5,
+      "comment": "Using this iPad for college notes and Netflix. The display is gorgeous and the battery lasts a full day. USB-C is a welcome upgrade. Love it!",
+      "createdAt": "2026-07-11T09:00:00Z"
+    },
+    {
+      "id": "rev-003",
+      "productId": "prod-003",
+      "customerId": "customer-001",
+      "customerName": "Vikram Mehta",
+      "rating": 5,
+      "comment": "The noise cancellation on the XM5 is unreal. I use it daily on Delhi Metro and can't hear a thing. Sound quality is top tier. Worth every rupee.",
+      "createdAt": "2026-07-12T15:20:00Z"
+    },
+    {
+      "id": "rev-004",
+      "productId": "prod-009",
+      "customerId": "customer-001",
+      "customerName": "Priya Patel",
+      "rating": 5,
+      "comment": "Changed my life. I've built 4 new habits in 2 months after reading this book. James Clear explains complex psychology in such a simple, actionable way.",
+      "createdAt": "2026-07-13T18:00:00Z"
+    },
+    {
+      "id": "rev-005",
+      "productId": "prod-010",
+      "customerId": "customer-001",
+      "customerName": "Rohan Gupta",
+      "rating": 5,
+      "comment": "This book completely changed how I think about investing and money. Not a typical finance book — it's about the emotional side of money. Must read!",
+      "createdAt": "2026-07-14T10:30:00Z"
+    },
+    {
+      "id": "rev-006",
+      "productId": "prod-011",
+      "customerId": "customer-001",
+      "customerName": "Meera Singh",
+      "rating": 4,
+      "comment": "A beautiful, calming read. Made me rethink my priorities in life. The hardcover edition is gorgeous and looks great on my bookshelf.",
+      "createdAt": "2026-07-15T14:00:00Z"
+    },
+    {
+      "id": "rev-007",
+      "productId": "prod-015",
+      "customerId": "customer-001",
+      "customerName": "Ananya Sharma",
+      "rating": 5,
+      "comment": "Using this Vitamin C serum for 3 weeks and dark spots have reduced visibly. Doesn't feel sticky at all. Perfect formula for Indian skin!",
+      "createdAt": "2026-07-15T09:15:00Z"
+    },
+    {
+      "id": "rev-008",
+      "productId": "prod-016",
+      "customerId": "customer-001",
+      "customerName": "Divya Kapoor",
+      "rating": 4,
+      "comment": "The day cream with SPF is my favourite part. Gives a nice glow without being oily. The entire kit is great value for ₹899.",
+      "createdAt": "2026-07-16T11:00:00Z"
+    },
+    {
+      "id": "rev-009",
+      "productId": "prod-017",
+      "customerId": "customer-001",
+      "customerName": "Neha Reddy",
+      "rating": 5,
+      "comment": "Gentle on my sensitive skin and smells amazing. The turmeric really helps with blemishes. I've been using it daily for a month — my skin has never been clearer.",
+      "createdAt": "2026-07-17T08:45:00Z"
+    },
+    {
+      "id": "rev-010",
+      "productId": "prod-018",
+      "customerId": "customer-001",
+      "customerName": "Radhika Nair",
+      "rating": 5,
+      "comment": "My go-to foundation! Matches my skin tone perfectly and doesn't cake up even in Mumbai humidity. Lasts a full 8 hours at work. Highly recommend 310 Sun Beige shade.",
+      "createdAt": "2026-07-17T16:20:00Z"
+    },
+    {
+      "id": "rev-011",
+      "productId": "prod-020",
+      "customerId": "customer-001",
+      "customerName": "Sunita Rao",
+      "rating": 5,
+      "comment": "Best addition to my kitchen! Fries samosas and French fries with zero oil, and they taste just as crispy. My kids love it. Extremely easy to clean too.",
+      "createdAt": "2026-07-18T11:15:00Z"
+    },
+    {
+      "id": "rev-012",
+      "productId": "prod-005",
+      "customerId": "customer-001",
+      "customerName": "Aditya Joshi",
+      "rating": 5,
+      "comment": "The best mouse I've ever used. The MagSpeed wheel is addictive, and tracking on glass is magical. Battery lasts literally months. A productivity beast!",
+      "createdAt": "2026-07-18T14:30:00Z"
+    },
+    {
+      "id": "rev-013",
+      "productId": "prod-012",
+      "customerId": "customer-001",
+      "customerName": "Karan Malhotra",
+      "rating": 4,
+      "comment": "Rich Dad Poor Dad opened my eyes to financial literacy at 22. Some concepts feel dated but the core message about assets vs liabilities is timeless. Every young Indian should read this.",
+      "createdAt": "2026-07-19T09:00:00Z"
+    },
+    {
+      "id": "rev-014",
+      "productId": "prod-008",
+      "customerId": "customer-001",
+      "customerName": "Tanya Bhatia",
+      "rating": 5,
+      "comment": "I read by the pool in Goa and it survived splashes! The warm light feature is a game-changer for night reading. Battery truly lasts weeks. Best gift for book lovers.",
+      "createdAt": "2026-07-19T12:00:00Z"
+    }
+  ]
+}
